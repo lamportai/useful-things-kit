@@ -3,8 +3,8 @@
   "site": "https://lamportai.com",
   "xUrl": "https://x.com/joeltuckerlabs",
   "xHandle": "@joeltuckerlabs",
-  "counterEndpoint": "",
-  "counterEndpointNote": "Empty until the use-counter Worker ships as its own reviewed release . Empty means counter.js sends nothing and the CSP connect-src stays 'none'. Set it here once, rebuild, and every tool picks it up.",
+  "counterEndpoint": "https://lamportai-counter.lamporttechnologies.workers.dev",
+  "counterEndpointNote": "The use-counter Worker (its own reviewed release, daily write cap, log, off switch). counter.js posts here only on counterHosts; the tool CSP connect-src opens to this one origin. Rebuild every tool after a change.",
   "categories": [
     {
       "slug": "tax",

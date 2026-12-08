@@ -50,7 +50,8 @@ ok('launch: Show HN draft for the owner, title 80 or fewer', /Status: DRAFT for 
 ok('launch: directory checklist marks paid directories SKIP', /There's An AI For That \| SKIP/.test(fs.readFileSync(B('launch', 'directories.md'), 'utf8')));
 ok('repo: README, MIT LICENSE, site and src present', ['README.md', 'LICENSE', 'site/tools/kit-example/index.html', 'src/tool.json', 'site/assets/kit/v1/fonts/OFL-Archivo.txt'].every((f) => fs.existsSync(B('repo', f))) && /MIT License[\s\S]*Lamport Labs, LLC/.test(fs.readFileSync(B('repo', 'LICENSE'), 'utf8')));
 const page = fs.readFileSync(B('out', 'tools', SLUG, 'index.html'), 'utf8');
-ok('page: CSP connect-src self only and form-action none while counter and email are off', page.includes("connect-src &#39;self&#39;;") && page.includes("form-action &#39;none&#39;"));
+const CE = JSON.parse(fs.readFileSync(path.join(KIT, 'config.json'), 'utf8')).counterEndpoint;
+ok('page: CSP connect-src is self plus the counter origin only (self only while the counter is off), form-action none while email is off', page.includes(CE ? 'connect-src &#39;self&#39; ' + new URL(CE).origin + ';' : 'connect-src &#39;self&#39;;') && page.includes("form-action &#39;none&#39;"));
 fresh(); fs.writeFileSync(B('src', 'data', 'codes.json'), '[{"code":"570","source":"https://www.irs.gov/x"}]'); fs.appendFileSync(B('src', 'tool.js'), '\nfetch("data/codes.json").then(function (r) { return r.json(); });\n');
 r = kit(['all', SLUG]);
 ok('check: a tool may fetch its own data/*.json (review 3)', r.code === 0, firstFails(r));
