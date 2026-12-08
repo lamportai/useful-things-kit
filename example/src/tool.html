@@ -1,0 +1,29 @@
+    <div class="bento bento-7-5">
+      <form class="fig" id="dc-form" novalidate>
+        <div class="fig-head"><span class="label fig-label">FIG. 01 // INPUT</span><span class="label muted">Two dates</span></div>
+        <div class="bento bento-2">
+          <div class="field"><label for="dc-start">Start date</label><input class="input" type="date" id="dc-start" required></div>
+          <div class="field"><label for="dc-end">End date</label><input class="input" type="date" id="dc-end" required></div>
+        </div>
+        <p class="hint body-sm muted m0" id="dc-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit">Count days</button>
+      </form>
+      <div class="fig fig-dim" aria-live="polite">
+        <div class="fig-head"><span class="label fig-label">FIG. 02 // RESULT</span><span class="label muted" id="dc-range">No dates yet</span></div>
+        <p class="result-empty body-sm" id="dc-empty">Pick two dates and press Count days.</p>
+        <div class="result stack" id="dc-result" hidden>
+          <div><span class="label muted">Weekdays</span><p class="figure" id="dc-weekdays">0</p></div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th scope="col">Count</th><th scope="col" class="num">Days</th><th scope="col">Note</th></tr></thead>
+              <tbody>
+                <tr><td>Calendar days</td><td class="num" id="dc-cal">0</td><td>Every day after the start, up to the end</td></tr>
+                <tr><td>Weekdays</td><td class="num" id="dc-wd">0</td><td>Monday to Friday</td></tr>
+                <tr><td>Weekend days</td><td class="num" id="dc-we">0</td><td>Saturday and Sunday</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="m0"><span class="flag flag-info" id="dc-flag">Holidays not skipped</span></p>
+        </div>
+      </div>
+    </div>

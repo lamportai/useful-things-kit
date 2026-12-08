@@ -1,0 +1,7 @@
+You get this email because you signed up for new free tools at lamportai.com and confirmed your address.
+
+Lamport Labs, LLC
+33175 Temecula Pkwy Suite A8011
+Temecula, CA 92592
+
+Unsubscribe in one click: {{ unsubscribe_url }}

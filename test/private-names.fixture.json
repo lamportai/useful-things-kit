@@ -1,0 +1,1 @@
+{ "names": ["Jane", "Sample"], "note": "Made-up names for the self-test. Real private names go in kit/private-names.local.json, which is never committed." }

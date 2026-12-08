@@ -1,0 +1,13 @@
+.env
+.env.*
+*.key
+*.pem
+*.local.json
+builds/
+_old/
+BUILDER-STARTED.txt
+test/tmp/
+test/shots/*.png
+node_modules/
+.DS_Store
+files.sha256

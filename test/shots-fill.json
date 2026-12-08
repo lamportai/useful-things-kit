@@ -1,0 +1,1 @@
+{"fields":{"#dc-start":"2026-01-01","#dc-end":"2026-01-31"},"click":"#dc-form button[type=submit]","wait":"#dc-result"}

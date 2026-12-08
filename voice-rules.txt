@@ -1,0 +1,85 @@
+# voice-rules.txt: the built-in banned-word list for kit.mjs check and launch.
+#
+# Used when no local voice checker is set (kit.local.json voiceCheck or KIT_VOICE_CHECK).
+# Matching: case-insensitive, whole words or phrases. One term per line, under [banned].
+# Add a term here and every check picks it up on its next run.
+
+[banned]
+streamline
+intuitive
+folks
+delve
+dive into
+embark
+navigate
+leverage
+harness
+foster
+underscore
+showcase
+robust
+seamless
+holistic
+pivotal
+intricate
+myriad
+plethora
+tapestry
+realm
+vibrant
+bustling
+elevate
+unleash
+transformative
+unparalleled
+paradigm
+groundbreaking
+game-changer
+cutting-edge
+revolutionary
+revolutionize
+synergy
+empower
+empowers
+empowering
+unlock
+world-class
+best-in-class
+ecosystem
+supercharge
+comprehensive
+multifaceted
+breathtaking
+must-visit
+must-see
+stunning
+testament
+rich history
+rich tapestry
+in today's world
+in today's fast-paced
+in today's digital
+in today's competitive
+it's important to note
+it's worth noting
+needless to say
+moreover
+furthermore
+that being said
+in conclusion
+i hope this helps
+feel free to reach out
+don't hesitate
+great question
+love it
+exactly right
+this is the right call
+i love this
+starts as a
+starts with a
+not just a
+here's how it works
+here is how it works
+whether you're
+ready to get started
+built for you, by

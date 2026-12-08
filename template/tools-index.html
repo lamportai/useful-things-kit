@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free tools from LamportAI</title>
+<meta name="description" content="Free tools built with AI by LamportAI. Each one runs in your browser, needs no account and cites a source for every fact it shows.">
+<link rel="canonical" href="{{url}}">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0D0F0F">
+<meta http-equiv="Content-Security-Policy" content="{{csp}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free tools from LamportAI">
+<meta property="og:description" content="Free tools built with AI. Each one runs in your browser, needs no account and cites its sources.">
+<meta property="og:url" content="{{url}}">
+<meta property="og:site_name" content="LamportAI">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@joeltuckerlabs">
+<meta name="twitter:creator" content="@joeltuckerlabs">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/kit/v1/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/kit/v1/fonts/geist-mono-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/kit/v1/kit.css">
+<script type="application/ld+json">{{{jsonld}}}</script>
+</head>
+<body>
+<a class="skip" href="#tools">Skip to the tools</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="dot" aria-hidden="true"></span><span>LAMPORT AI</span><span class="tag label">// USEFUL BUSINESSES, BUILT WITH AI</span></a>
+    <nav class="site-nav label" aria-label="Primary">
+      <a class="navlink" href="/case-studies/">Case studies</a>
+      <a class="btn btn-secondary" href="https://x.com/joeltuckerlabs" rel="noopener" aria-label="Follow the build on X, @joeltuckerlabs"><svg class="x-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>Follow</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="row"><span class="chip chip-live">{{count}} live</span><span class="chip chip-plain">Free tools</span></div>
+    <h1 class="display-xl" id="page-title">Free tools, built with AI</h1>
+    <p class="answer"><strong>Free tools LamportAI built with AI, newest first.</strong> Each one does one job, runs in your browser, needs no account and links a source for every fact it shows.</p>
+  </section>
+
+  <section id="tools" class="bento bento-3" aria-label="All free tools">
+{{{cardsHtml}}}
+  </section>
+
+  {{{emailHtml}}}
+
+  <section class="follow" aria-labelledby="follow-title">
+    <div class="stack-sm">
+      <span class="label fig-label">BUILT IN PUBLIC</span>
+      <h2 class="headline-md" id="follow-title">Follow the build on X</h2>
+      <p class="body-md muted m0">The build-in-public account behind these tools: <span class="handle">@joeltuckerlabs</span></p>
+    </div>
+    <a class="btn btn-primary btn-block" href="https://x.com/joeltuckerlabs" rel="noopener"><svg class="x-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>Follow @joeltuckerlabs</span></a>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Free tools from LamportAI, a brand of Lamport Labs, LLC.</span>
+    <nav aria-label="Footer">
+      <a href="/case-studies/">Case studies</a>
+      <a href="/start/">Have us build yours</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,134 @@
+{
+  "kitVersion": "v1",
+  "site": "https://lamportai.com",
+  "xUrl": "https://x.com/joeltuckerlabs",
+  "xHandle": "@joeltuckerlabs",
+  "counterEndpoint": "",
+  "counterEndpointNote": "Empty until the use-counter Worker ships as its own reviewed release . Empty means counter.js sends nothing and the CSP connect-src stays 'none'. Set it here once, rebuild, and every tool picks it up.",
+  "categories": [
+    {
+      "slug": "tax",
+      "label": "Tax",
+      "advice": true,
+      "group": "money"
+    },
+    {
+      "slug": "finance",
+      "label": "Personal finance",
+      "advice": true,
+      "group": "money"
+    },
+    {
+      "slug": "legal",
+      "label": "Legal",
+      "advice": true
+    },
+    {
+      "slug": "health",
+      "label": "Health",
+      "advice": true
+    },
+    {
+      "slug": "home",
+      "label": "Home"
+    },
+    {
+      "slug": "trades",
+      "label": "Trades"
+    },
+    {
+      "slug": "auto",
+      "label": "Auto"
+    },
+    {
+      "slug": "logistics",
+      "label": "Logistics and shipping"
+    },
+    {
+      "slug": "travel",
+      "label": "Travel"
+    },
+    {
+      "slug": "food",
+      "label": "Food and cooking"
+    },
+    {
+      "slug": "developer-tools",
+      "label": "Developer tools"
+    },
+    {
+      "slug": "consumer-safety",
+      "label": "Consumer safety"
+    },
+    {
+      "slug": "education",
+      "label": "Education"
+    },
+    {
+      "slug": "real-estate",
+      "label": "Real estate"
+    },
+    {
+      "slug": "creators",
+      "label": "Creators"
+    },
+    {
+      "slug": "small-business-ops",
+      "label": "Small business"
+    },
+    {
+      "slug": "science",
+      "label": "Science"
+    },
+    {
+      "slug": "gov-services",
+      "label": "Government services"
+    },
+    {
+      "slug": "parenting",
+      "label": "Parenting"
+    },
+    {
+      "slug": "pets",
+      "label": "Pets"
+    },
+    {
+      "slug": "agriculture",
+      "label": "Agriculture"
+    },
+    {
+      "slug": "manufacturing",
+      "label": "Manufacturing"
+    },
+    {
+      "slug": "nonprofits",
+      "label": "Nonprofits"
+    }
+  ],
+  "breadthWindow": 7,
+  "counterHosts": [
+    "lamportai.com"
+  ],
+  "counterHostsNote": "counter.js sends only when the page host is in this list, so previews on localhost or pages.dev never count.",
+  "emailCapture": {
+    "enabled": false,
+    "provider": "Kit (kit.com) Free plan",
+    "accountCreated": null,
+    "doubleOptInConfirmed": null,
+    "testSignupConfirmed": null,
+    "formAction": "",
+    "allowedFormOrigins": [
+      "https://app.kit.com"
+    ],
+    "privacyUrl": "/privacy/",
+    "privacyNamesKit": false,
+    "footerFile": "kit/email/footer.txt",
+    "note": "Launch standard (c). Off until the Kit account exists. While enabled is false no email block renders on any page and CSP form-action stays none. Turning it on needs every field set (dates from the day each was seen, formAction on an allowed origin, the live privacy page naming Kit); otherwise the build stops. Steps in kit/email/README.md. The Kit form URL origin is FIELD VERIFY when the account is made: if it is not app.kit.com, the reviewer adds it to allowedFormOrigins."
+  },
+  "breadthNote": "BREADTH RULE: no more than 1 of any 7 consecutive ships in the same area. Categories with the same group count as one area (tax and personal finance).",
+  "github": {
+    "accountExists": false,
+    "owner": "",
+    "note": "Launch standard (a). The new GitHub account does not exist yet. When it does: set accountExists and owner, create one public repo per tool, push builds/<slug>/repo/, set tool.json repoUrl, rerun kit.mjs all. Free features only."
+  }
+}

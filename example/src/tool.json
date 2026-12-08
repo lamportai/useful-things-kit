@@ -1,0 +1,71 @@
+{
+  "slug": "kit-example",
+  "name": "Business Days Counter",
+  "tagline": "days and weekdays between two dates",
+  "category": "small-business-ops",
+  "status": "coming",
+  "shipped": null,
+  "noindex": true,
+  "title": "Business Days Counter: days between two dates",
+  "description": "Count calendar days and weekdays between two dates, free in your browser. Kit example page for LamportAI builders; not a shipped tool.",
+  "h1": "Business Days Counter",
+  "answer": "**Business Days Counter counts the calendar days and the weekdays (Monday to Friday) between two dates.** It is for anyone checking a deadline written as a number of days. This page is the kit example: builders copy its shape, it does not ship.",
+  "who": "Anyone reading a deadline that says a number of days or business days.",
+  "privacy": "Nothing you type leaves your browser",
+  "disclaimer": null,
+  "howTitle": "Three steps, all in your browser",
+  "steps": [
+    "Pick the start date and the end date.",
+    "Press **Count days**. The math runs on this page.",
+    "Read the counts of calendar days, weekdays and weekend days."
+  ],
+  "faqs": [
+    {
+      "q": "Does it count the start date?",
+      "a": "No. It counts the days after the start date up to and including the end date, the way most written deadlines count."
+    },
+    {
+      "q": "Does it skip public holidays?",
+      "a": "No. Weekdays here means Monday to Friday. Holidays differ by country, state and employer, so check the rule that sets your deadline."
+    },
+    {
+      "q": "Is anything I type sent anywhere?",
+      "a": "No. The dates stay in your browser. The page counts one use (the tool name, the day, and whether this browser used it before) and nothing else."
+    }
+  ],
+  "sources": [
+    {
+      "label": "MDN Web Docs: Date (how the browser stores dates)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date",
+      "read": "2026-12-07"
+    }
+  ],
+  "related": [
+    {
+      "label": "All free tools",
+      "url": "/tools/"
+    }
+  ],
+  "schemaCategory": "UtilitiesApplication",
+  "featureList": [
+    "Calendar days between two dates",
+    "Weekdays between two dates",
+    "Runs in the browser"
+  ],
+  "connectOrigins": [],
+  "builder": "Claude",
+  "notes": "Kit example, not a ship.",
+  "launch": {
+    "pain": {
+      "text": "people keep asking how many business days a deadline really leaves them.",
+      "url": "https://example.com/kit-example-placeholder-signal"
+    },
+    "facts": [
+      {
+        "text": "Counts weekdays Monday to Friday; holidays are not skipped.",
+        "source": "kit/example/src/tool.js"
+      }
+    ],
+    "screenshot": "kit/test/shots/kit-example-390.png"
+  }
+}

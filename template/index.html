@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{url}}">
+<meta name="robots" content="{{robots}}">
+<meta name="theme-color" content="#0D0F0F">
+<meta http-equiv="Content-Security-Policy" content="{{csp}}">
+<meta name="lk-slug" content="{{slug}}">
+<meta name="lk-counter" content="{{counterEndpoint}}">
+<meta name="lk-hosts" content="{{counterHosts}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:site_name" content="LamportAI">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@joeltuckerlabs">
+<meta name="twitter:creator" content="@joeltuckerlabs">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/kit/v1/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/kit/v1/fonts/geist-mono-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/kit/v1/kit.css">
+<script type="application/ld+json">{{{jsonld}}}</script>
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the tool</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="dot" aria-hidden="true"></span><span>LAMPORT AI</span><span class="tag label">// USEFUL BUSINESSES, BUILT WITH AI</span></a>
+    <nav class="site-nav label" aria-label="Primary">
+      <a class="navlink" href="/tools/">Tools</a>
+      <a class="navlink" href="/case-studies/">Case studies</a>
+      <a class="btn btn-secondary" href="https://x.com/joeltuckerlabs" rel="noopener" aria-label="Follow the build on X, @joeltuckerlabs"><svg class="x-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>Follow</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <section class="hero" aria-labelledby="tool-title">
+    <div class="row">
+      <span class="chip {{statusChipClass}}">{{statusLabel}}</span>
+      <span class="chip chip-plain">{{categoryLabel}}</span>
+    </div>
+    <h1 class="display-xl" id="tool-title">{{h1}}</h1>
+    <p class="answer" id="answer">{{{answerHtml}}}</p>
+    <ul class="free-note" aria-label="About this tool">
+      <li>Free tool</li>
+      <li>No account</li>
+      {{{privacyItem}}}
+    </ul>
+  </section>
+
+  <section id="tool" class="stack" aria-label="{{name}}" tabindex="-1">
+{{{toolHtml}}}
+  </section>
+
+  {{{disclaimerHtml}}}
+
+  <section class="stack" aria-labelledby="how-title">
+    <span class="label fig-label">HOW IT WORKS</span>
+    <h2 class="headline-lg" id="how-title">{{howTitle}}</h2>
+    <ol class="steps">
+{{{stepsHtml}}}
+    </ol>
+  </section>
+
+  <section class="stack" aria-labelledby="faq-title">
+    <span class="label fig-label">QUESTIONS</span>
+    <h2 class="headline-lg" id="faq-title">Questions people ask</h2>
+    <div class="faq">
+{{{faqHtml}}}
+    </div>
+  </section>
+
+  <section class="stack" aria-labelledby="sources-title">
+    <span class="label fig-label">SOURCES</span>
+    <h2 class="headline-md" id="sources-title">Where every fact on this page comes from</h2>
+    <ul class="sources">
+{{{sourcesHtml}}}
+    </ul>
+  </section>
+
+  {{{relatedHtml}}}
+
+  {{{emailHtml}}}
+
+  <section class="follow" aria-labelledby="follow-title">
+    <div class="stack-sm">
+      <span class="label fig-label">BUILT IN PUBLIC</span>
+      <h2 class="headline-md" id="follow-title">Follow the build on X</h2>
+      <p class="body-md muted m0">The build-in-public account behind these tools: <span class="handle">@joeltuckerlabs</span></p>
+    </div>
+    <a class="btn btn-primary btn-block" href="https://x.com/joeltuckerlabs" rel="noopener"><svg class="x-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>Follow @joeltuckerlabs</span></a>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>{{footerLine}}</span>
+    <nav aria-label="Footer">
+      <a href="/tools/">All free tools</a>
+      <a href="/case-studies/">Case studies</a>
+      <a href="/start/">Have us build yours</a>
+      <a href="/privacy/">Privacy</a>
+      {{{repoHtml}}}
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/kit/v1/counter.js" defer></script>
+{{{scripts}}}
+</body>
+</html>

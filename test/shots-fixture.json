@@ -1,0 +1,8 @@
+{
+  "note": "Neutral copy for screenshots only: shows the example as a live tool would look. Never shipped.",
+  "status": "live",
+  "shipped": "2026-12-07",
+  "noindex": false,
+  "answer": "**Business Days Counter counts the calendar days and the weekdays (Monday to Friday) between two dates.** It is for anyone checking a deadline written as a number of days.",
+  "description": "Count calendar days and weekdays between two dates, free in your browser. No account, and nothing you type leaves the page."
+}

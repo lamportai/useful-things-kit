@@ -1,0 +1,218 @@
+{
+  "verified": "2026-12-07",
+  "submitEmail": "hello@lamportai.com",
+  "rule": "free values: yes (the directory says free), no-fee-stated (the form has no fee and no required paid step, but the page never says free), paused, unclear, not-verified, skip. The kit lists only yes and no-fee-stated as submit targets. fits: any, ai (AI tools only), developer (developer tools only). Re-check the submit page the day you submit; if a fee appears, skip it. multiFeatureOnly: listed only when tool.json multiFeature is true. ownerOnly: never in the agent submit list; drafted for the owner on a notable ship.",
+  "directories": [
+    {
+      "name": "Launching Next",
+      "submitUrl": "https://www.launchingnext.com/submit/",
+      "fits": "any",
+      "free": "yes",
+      "requirements": "Form: name, URL, 5 to 8 word headline, description up to 2,500 characters, 5 to 10 tags, category. Reviewed daily; email if published. No account or badge stated.",
+      "paid": "$99 upgrade for review within 1 business day (skip)",
+      "quote": "Submitting to Launching Next is free",
+      "verified": "2026-12-07",
+      "how": "own page launchingnext.com/submit/, read 2026-12-07"
+    },
+    {
+      "name": "ShowMeYourSaaS (Maybe Labs launch directory)",
+      "submitUrl": "https://maybelabs.ai/launch/submit",
+      "fits": "any",
+      "free": "yes",
+      "requirements": "Maybe Labs now sends launches to its sister site ShowMeYourSaaS. Free tier, reviewed before publication; covers SaaS and AI tools from indie makers.",
+      "paid": "video credits from $10 (not a listing fee; skip)",
+      "quote": "Listing your product is free, whether or not you make a video.",
+      "verified": "2026-12-07",
+      "how": "own page maybelabs.ai/launch, /launch/guidelines, /launch/submit, read 2026-12-07"
+    },
+    {
+      "name": "AlternativeTo",
+      "submitUrl": "https://alternativeto.net/manage-item/",
+      "fits": "any",
+      "free": "no-fee-stated",
+      "requirements": "Free account with a verified email. Admin review, no date promised. No links in the description. Its FAQ declines simple one-job online tools (calculators, converters, PDF tools), so submit only a tool that is more than that.",
+      "paid": "priority review, one-time fee shown before paying (skip)",
+      "quote": "Paying moves you up the queue",
+      "verified": "2026-12-07",
+      "how": "own page alternativeto.net/faq/ (manage-item is a sign-in page), read 2026-12-07",
+      "multiFeatureOnly": true
+    },
+    {
+      "name": "Product Hunt",
+      "submitUrl": "https://www.producthunt.com/launch",
+      "fits": "any",
+      "free": "no-fee-stated",
+      "requirements": "Notable ships only. Personal account (company accounts cannot post); a new account waits one week. Logo, at least one gallery image, launch tags. Scheduled launches are reviewed. The launch guide does not mention an upcoming or coming-soon page; it describes drafts and scheduling up to 30 days ahead.",
+      "paid": "none listed",
+      "quote": "you will need to wait one week before you can post a product.",
+      "verified": "2026-12-07",
+      "how": "own page producthunt.com/launch, which redirects to the help.producthunt.com launch guide, read 2026-12-07",
+      "ownerOnly": "Product Hunt posts only from a personal account, so a launch is a public post in a person's name: that person posts it, from a draft, when they choose."
+    },
+    {
+      "name": "DevHunt",
+      "submitUrl": "https://devhunt.org",
+      "fits": "developer",
+      "free": "yes",
+      "requirements": "Developer tools only. Sign in with GitHub or Google. A free listing gets a permanent page with a nofollow link.",
+      "paid": "launch $49, boosts $99 to $199, ads (skip)",
+      "quote": "Listing a tool is free: every tool gets a permanent page with a nofollow link.",
+      "verified": "2026-12-07",
+      "how": "own page devhunt.org and devhunt.org/faq, read 2026-12-07"
+    },
+    {
+      "name": "Future Tools",
+      "submitUrl": "https://www.futuretools.io/submit-a-tool",
+      "fits": "ai",
+      "free": "no-fee-stated",
+      "requirements": "AI tools only. Form: name, URL, short description, category, pricing, email, CAPTCHA. Manual review.",
+      "paid": "none listed",
+      "quote": "Know an AI tool that should be in our database? Submit it below and Matt will review it.",
+      "verified": "2026-12-07",
+      "how": "own page futuretools.io/submit-a-tool, read 2026-12-07"
+    },
+    {
+      "name": "AI Tools Directory",
+      "submitUrl": "https://aitoolsdirectory.com/submit-tool",
+      "fits": "ai",
+      "free": "no-fee-stated",
+      "requirements": "AI tools only; non-AI submissions are refused. Manual review. Copy must be unique and not AI-written, so a person writes or rewrites the listing.",
+      "paid": "Fast Track and Featured, prices not shown (skip)",
+      "quote": "we only list AI-related tools. Non-AI submissions won't be approved",
+      "verified": "2026-12-07",
+      "how": "own page aitoolsdirectory.com/submit-tool, read 2026-12-07"
+    },
+    {
+      "name": "Insidr",
+      "submitUrl": "https://www.insidr.ai/submit-tools/",
+      "fits": "ai",
+      "free": "no-fee-stated",
+      "requirements": "AI tools only. Form: name, site, category, pricing, what it does, name, email. Every submission reviewed.",
+      "paid": "sponsored spots, prices not shown (skip)",
+      "quote": "We review every submission, and add the ones we would recommend to our readers.",
+      "verified": "2026-12-07",
+      "how": "own page insidr.ai/submit-tools/, read 2026-12-07"
+    },
+    {
+      "name": "Dang.ai",
+      "submitUrl": "https://dang.ai/submit",
+      "fits": "ai",
+      "free": "yes",
+      "requirements": "AI tools only. Free account by email link. The free route needs a crawlable backlink to dang.ai from our site (decide per tool), 1 category, up to 4 weeks review.",
+      "paid": "Basic $49 one-time; Pro $49 then $19 a month (skip)",
+      "quote": "Requires a crawlable backlink to dang.ai, 1 category, and up to 4 weeks for review.",
+      "verified": "2026-12-07",
+      "how": "own page dang.ai/submit, read 2026-12-07"
+    },
+    {
+      "name": "freeaiforthat",
+      "submitUrl": "https://freeaiforthat.com/submit",
+      "fits": "ai",
+      "free": "yes",
+      "requirements": "AI tools only, free for at least 7 days. A free listing needs its Free plan verified badge shown on our site (a link back; decide per tool). Usually live the same day.",
+      "paid": "Featured $9, Spotlight $29, Takeover $99, each 3 days (skip)",
+      "quote": "Free to list. Pay only for extra reach.",
+      "verified": "2026-12-07",
+      "how": "own page freeaiforthat.com/submit, read 2026-12-07"
+    },
+    {
+      "name": "Uneed",
+      "submitUrl": "https://www.uneed.best/submit-a-tool",
+      "fits": "any",
+      "free": "paused",
+      "requirements": "Free line paused until January 1 except for paying members. Recheck after that date.",
+      "paid": "Skip the line $39.99, Fast-track $19.99, Pro $99 a year and more (skip)",
+      "quote": "Paused until January 1, still open for Uneed Pro members.",
+      "verified": "2026-12-07",
+      "how": "own page uneed.best/submit-a-tool and /pricing, read 2026-12-07"
+    },
+    {
+      "name": "BetaList",
+      "submitUrl": "https://betalist.com/submit",
+      "fits": "any",
+      "free": "unclear",
+      "requirements": "The submit page says you pick a plan after confirming your email; no free plan named; the pricing page is 404.",
+      "paid": "plans not shown",
+      "quote": "nothing is published until you do.",
+      "verified": "2026-12-07",
+      "how": "own page betalist.com/submit, read 2026-12-07"
+    },
+    {
+      "name": "Microlaunch",
+      "submitUrl": "https://microlaunch.net",
+      "fits": "any",
+      "free": "unclear",
+      "requirements": "No free launch described on the pages read.",
+      "paid": "Launch Pro $39, Plus $79, Everywhere $149 (skip)",
+      "quote": "",
+      "verified": "2026-12-07",
+      "how": "own page microlaunch.net and /premium, read 2026-12-07"
+    },
+    {
+      "name": "SaaSHub",
+      "submitUrl": "https://www.saashub.com/services/submit",
+      "fits": "any",
+      "free": "not-verified",
+      "requirements": "Its page refused our reader (403) on 2026-12-07. Open it by hand before deciding.",
+      "paid": "not read",
+      "quote": "",
+      "verified": null,
+      "how": "403 on 2026-12-07"
+    },
+    {
+      "name": "Peerlist Launchpad",
+      "submitUrl": "https://peerlist.io/launchpad",
+      "fits": "any",
+      "free": "not-verified",
+      "requirements": "Its page refused our reader (403) on 2026-12-07.",
+      "paid": "not read",
+      "quote": "",
+      "verified": null,
+      "how": "403 on 2026-12-07"
+    },
+    {
+      "name": "Indie Hackers products",
+      "submitUrl": "https://www.indiehackers.com/products",
+      "fits": "any",
+      "free": "not-verified",
+      "requirements": "Its page refused our reader (403) on 2026-12-07.",
+      "paid": "not read",
+      "quote": "",
+      "verified": null,
+      "how": "403 on 2026-12-07"
+    },
+    {
+      "name": "Fazier",
+      "submitUrl": "https://fazier.com/launch",
+      "fits": "any",
+      "free": "not-verified",
+      "requirements": "The page did not render for our reader (Loading only) and pricing was 404 on 2026-12-07.",
+      "paid": "not read",
+      "quote": "",
+      "verified": null,
+      "how": "no text on 2026-12-07"
+    },
+    {
+      "name": "There's An AI For That",
+      "submitUrl": "",
+      "fits": "ai",
+      "free": "skip",
+      "requirements": "",
+      "paid": "paid only, $49 basic to $437 (third-party reviews; not rechecked on its own page). Its free route is a reply on X, by a person by hand only.",
+      "quote": "",
+      "verified": null,
+      "how": "third-party lists: saascity.io 2026-10-07, maybelabs.ai 2026-11-15"
+    },
+    {
+      "name": "Futurepedia",
+      "submitUrl": "",
+      "fits": "ai",
+      "free": "skip",
+      "requirements": "",
+      "paid": "no public submit route, last offer $497 (third-party reviews; not rechecked)",
+      "quote": "",
+      "verified": null,
+      "how": "third-party lists: saascity.io 2026-10-07, submitator.com 2026-10-18"
+    }
+  ]
+}
